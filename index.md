@@ -7,6 +7,7 @@ title: Home
 
 I am Arda Burak Yiğit. Welcome to my personal website.
 
-### Navigation
-* [👉 About Me](about.html)
-* [👉 Presentation Topic](presentation.html)
+## Navigation
+* 👉 [About Me](./about)
+* 👉 [Blog](./blog)
+* 👉 [Presentation Topic](./presentation)
